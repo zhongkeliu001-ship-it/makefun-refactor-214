@@ -8,7 +8,7 @@ Standard library only.
 import os
 from pathlib import Path
 
-ENTRY = "refactor: small cleanup, 214 files, net +1 line, tests pass, nothing to see here, you're welcome"
+ENTRY = "refactor: 214 files, net +1 line, tests pass, the diff is mostly whitespace, you're welcome"
 
 
 def main() -> None:
